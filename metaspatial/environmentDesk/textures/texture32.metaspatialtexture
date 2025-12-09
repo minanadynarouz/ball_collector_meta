@@ -1,0 +1,9 @@
+entities:
+  components:
+    com.meta.components.Name:
+      name: texture3
+    com.meta.components.Texture:
+      image: ref:Soil_ORM1
+      sampler: ref:sampler05
+metadata:
+  version: 1.35

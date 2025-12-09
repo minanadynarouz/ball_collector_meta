@@ -1,0 +1,184 @@
+scene: docref:Main.scene
+entities:
+  com.meta.models.AssetFolder:
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Chrome Rough Default
+        com.meta.components.Name:
+          name: plane
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_0
+            - ref:Material_0.011
+        com.meta.components.Name:
+          name: A sturdy, stone wall
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Material
+        com.meta.components.Name:
+          name: cube
+  com.meta.models.AssetRoot:
+    - components:
+        com.meta.components.AssetMetadata:
+          {}
+        com.meta.components.AssetRoot:
+          defaultScene: ref:Scene
+          scenes:
+            - ref:Scene
+  com.meta.models.Image:
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_0.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_0
+    - components:
+        com.meta.components.Asset:
+          path: assets/Brick_ORM.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Brick_ORM
+      tag: Brick_ORM
+    - components:
+        com.meta.components.Asset:
+          path: assets/Brick_Normal.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Brick_Normal
+      tag: Brick_Normal
+    - components:
+        com.meta.components.Asset:
+          path: assets/Brick_Color.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Brick_Color
+      tag: Brick_Color
+  com.meta.models.Material:
+    - uri: docref:materials/Chrome Rough Default.metaspatialmaterial
+      tag: Chrome Rough Default
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.011
+    - uri: docref:materials/Brick.metaspatialmaterial
+    - uri: docref:materials/Material.metaspatialmaterial
+      tag: Material
+  com.meta.models.Sampler:
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler0
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler1
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler2
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler3
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler4
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler5
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler6
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler7
+  com.meta.models.Texture:
+    - uri: docref:textures/texture1.metaspatialtexture
+      tag: texture1
+    - uri: docref:textures/texture2.metaspatialtexture
+      tag: texture2
+    - uri: docref:textures/texture3.metaspatialtexture
+      tag: texture3
+    - uri: docref:textures/New Texture.metaspatialtexture
+      tag: New Texture
+    - uri: docref:textures/New Texture1.metaspatialtexture
+      tag: New Texture1
+    - uri: docref:textures/New Texture2.metaspatialtexture
+      tag: New Texture2
+    - uri: docref:textures/New Texture3.metaspatialtexture
+      tag: New Texture3
+    - uri: docref:textures/New Texture4.metaspatialtexture
+      tag: New Texture4
+    - uri: docref:textures/New Texture5.metaspatialtexture
+      tag: New Texture5
+    - uri: docref:textures/New Texture6.metaspatialtexture
+      tag: New Texture6
+metadata:
+  version: 1.35

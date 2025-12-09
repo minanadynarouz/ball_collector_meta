@@ -1,0 +1,1471 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.2.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "max": [
+        0.19537928700447083,
+        8.777375221252441,
+        -0.8861997127532959
+      ],
+      "min": [
+        -0.24452899396419525,
+        8.340385437011719,
+        -0.9929607510566711
+      ],
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 0,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 0,
+      "byteOffset": 24
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 8280,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 8280,
+      "bufferView": 1,
+      "byteOffset": 33120
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 8280,
+      "bufferView": 1,
+      "byteOffset": 66240
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 31200,
+      "bufferView": 1,
+      "byteOffset": 99360
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 8280,
+      "bufferView": 1,
+      "byteOffset": 224160
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 8280,
+      "bufferView": 1,
+      "byteOffset": 257280
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 31200,
+      "bufferView": 1,
+      "byteOffset": 290400
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 31200,
+      "bufferView": 1,
+      "byteOffset": 415200
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 31200,
+      "bufferView": 1,
+      "byteOffset": 540000
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 24192,
+      "bufferView": 1,
+      "byteOffset": 664800
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 8280,
+      "bufferView": 1,
+      "byteOffset": 761568
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "max": [
+        0.2200000137090683,
+        11.652509689331055,
+        0.03980840742588043
+      ],
+      "min": [
+        -0.22000008821487427,
+        11.214991569519043,
+        -0.03980839252471924
+      ],
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 2,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 2,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "max": [
+        0.9509308934211731,
+        8.777104377746582,
+        0.21977464854717255
+      ],
+      "min": [
+        0.8512044548988342,
+        8.339760780334473,
+        -0.21948553621768951
+      ],
+      "bufferView": 3,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 3,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 3,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "max": [
+        0.9740188717842102,
+        10.864782333374023,
+        0.07330300658941269
+      ],
+      "min": [
+        0.0676782876253128,
+        8.723389625549316,
+        -0.07162169367074966
+      ],
+      "bufferView": 4,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 4,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 4,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "max": [
+        0.3122812509536743,
+        8.758401870727539,
+        0.9641954898834229
+      ],
+      "min": [
+        -0.1244620755314827,
+        8.320884704589844,
+        0.8696458339691162
+      ],
+      "bufferView": 5,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 5,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 5,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "max": [
+        -0.8501740097999573,
+        8.777104377746582,
+        0.2924872040748596
+      ],
+      "min": [
+        -0.953804075717926,
+        8.339760780334473,
+        -0.14612959325313568
+      ],
+      "bufferView": 6,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 6,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 6,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "max": [
+        0.14372795820236206,
+        10.86492919921875,
+        0.9836828112602234
+      ],
+      "min": [
+        -0.06685377657413483,
+        8.70852279663086,
+        0.06929577887058258
+      ],
+      "bufferView": 7,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 7,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 7,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "max": [
+        -0.06786340475082397,
+        10.864786148071289,
+        0.12871992588043213
+      ],
+      "min": [
+        -0.9739617705345154,
+        8.724211692810059,
+        -0.06679030507802963
+      ],
+      "bufferView": 8,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 8,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 8,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "max": [
+        0.06749162822961807,
+        10.866124153137207,
+        -0.06809546053409576
+      ],
+      "min": [
+        -0.10811758041381836,
+        8.723896980285645,
+        -1.0087776184082031
+      ],
+      "bufferView": 9,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 9,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 31200,
+      "bufferView": 9,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 24192,
+      "max": [
+        1.0238001346588135,
+        9.135380744934082,
+        1.0687909126281738
+      ],
+      "min": [
+        -1.0377992391586304,
+        2.866353750228882,
+        -1.0481079816818237
+      ],
+      "bufferView": 10,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 24192,
+      "bufferView": 10,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 24192,
+      "bufferView": 10,
+      "byteOffset": 24
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "max": [
+        0.2200000137090683,
+        11.217517852783203,
+        0.03980839252471924
+      ],
+      "min": [
+        -0.22000008821487427,
+        10.779999732971191,
+        -0.03980840742588043
+      ],
+      "bufferView": 11,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 11,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8280,
+      "bufferView": 11,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 264960,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 264960,
+      "byteLength": 794688,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1059648,
+      "byteLength": 264960,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1324608,
+      "byteLength": 264960,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1589568,
+      "byteLength": 998400,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2587968,
+      "byteLength": 264960,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2852928,
+      "byteLength": 264960,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3117888,
+      "byteLength": 998400,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4116288,
+      "byteLength": 998400,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5114688,
+      "byteLength": 998400,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6113088,
+      "byteLength": 774144,
+      "byteStride": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6887232,
+      "byteLength": 264960,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "C:\\Users\\GFX01\\Downloads\\TexturesCom_BrushedStainlessSteel_New_512_albedo.tif",
+      "mimeType": "image/tif",
+      "uri": "baseColor_1.tif"
+    },
+    {
+      "name": "..\\texture\\Boxing_Bag_lambert1_BaseColor.png",
+      "mimeType": "image/png",
+      "uri": "baseColor_2.png"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "buffer.bin",
+      "byteLength": 7152192
+    }
+  ],
+  "materials": [
+    {
+      "name": "phong1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1
+        ],
+        "roughnessFactor": 0.5527864098548889,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    },
+    {
+      "name": "lambert2",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.800000011920929,
+          0.800000011920929,
+          0.800000011920929,
+          1
+        ],
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 1
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pTorus8",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "pTorus3",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 14,
+            "NORMAL": 15,
+            "TEXCOORD_0": 16
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 4
+        }
+      ]
+    },
+    {
+      "name": "pTorus5",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 5
+        }
+      ]
+    },
+    {
+      "name": "pTorus21",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 20,
+            "NORMAL": 21,
+            "TEXCOORD_0": 22
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 6
+        }
+      ]
+    },
+    {
+      "name": "pTorus6",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 23,
+            "NORMAL": 24,
+            "TEXCOORD_0": 25
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 7
+        }
+      ]
+    },
+    {
+      "name": "pTorus7",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 26,
+            "NORMAL": 27,
+            "TEXCOORD_0": 28
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 8
+        }
+      ]
+    },
+    {
+      "name": "pTorus24",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 9
+        }
+      ]
+    },
+    {
+      "name": "pTorus23",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 32,
+            "NORMAL": 33,
+            "TEXCOORD_0": 34
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 10
+        }
+      ]
+    },
+    {
+      "name": "pTorus22",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 35,
+            "NORMAL": 36,
+            "TEXCOORD_0": 37
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 11
+        }
+      ]
+    },
+    {
+      "name": "Boxing_Bag",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 38,
+            "NORMAL": 39,
+            "TEXCOORD_0": 40
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 12
+        }
+      ]
+    },
+    {
+      "name": "pTorus2",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 13
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "RootNode",
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Boxing_Box_$AssimpFbx$_RotationPivot",
+      "translation": [
+        -0.011380946263670921,
+        7.259431838989258,
+        0.0051394253969192505
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Boxing_Box_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0.011380946263670921,
+        -7.259431838989258,
+        -0.0051394253969192505
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Boxing_Box_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        -0.011380946263670921,
+        7.259431838989258,
+        0.0051394253969192505
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Boxing_Box_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0.011380946263670921,
+        -7.259431838989258,
+        -0.0051394253969192505
+      ],
+      "children": [
+        5
+      ]
+    },
+    {
+      "name": "Boxing_Box",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": true,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null
+      },
+      "children": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41,
+        46,
+        51,
+        57
+      ]
+    },
+    {
+      "name": "pTorus8_$AssimpFbx$_RotationPivot",
+      "translation": [
+        -0.02457423135638237,
+        8.557807922363281,
+        -0.9287453293800354
+      ],
+      "children": [
+        7
+      ]
+    },
+    {
+      "name": "pTorus8_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0.02457423135638237,
+        -8.557807922363281,
+        0.9287453293800354
+      ],
+      "children": [
+        8
+      ]
+    },
+    {
+      "name": "pTorus8_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        -0.02457423135638237,
+        8.557807922363281,
+        -0.9287453293800354
+      ],
+      "children": [
+        9
+      ]
+    },
+    {
+      "name": "pTorus8_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0.02457423135638237,
+        -8.557807922363281,
+        0.9287453293800354
+      ],
+      "children": [
+        10
+      ]
+    },
+    {
+      "name": "pTorus8",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 0
+    },
+    {
+      "name": "pTorus3_$AssimpFbx$_RotationPivot",
+      "translation": [
+        0,
+        11.432509422302246,
+        0
+      ],
+      "children": [
+        12
+      ]
+    },
+    {
+      "name": "pTorus3_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0,
+        -11.432509422302246,
+        0
+      ],
+      "children": [
+        13
+      ]
+    },
+    {
+      "name": "pTorus3_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        0,
+        11.432509422302246,
+        0
+      ],
+      "children": [
+        14
+      ]
+    },
+    {
+      "name": "pTorus3_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0,
+        -11.432509422302246,
+        0
+      ],
+      "children": [
+        15
+      ]
+    },
+    {
+      "name": "pTorus3",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 1
+    },
+    {
+      "name": "pTorus5_$AssimpFbx$_RotationPivot",
+      "translation": [
+        2.4424906541753444e-15,
+        8.55904483795166,
+        0.00014452176401391625
+      ],
+      "children": [
+        17
+      ]
+    },
+    {
+      "name": "pTorus5_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        -2.4424906541753444e-15,
+        -8.55904483795166,
+        -0.00014452176401391625
+      ],
+      "children": [
+        18
+      ]
+    },
+    {
+      "name": "pTorus5_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        2.4424906541753444e-15,
+        8.55904483795166,
+        0.00014452176401391625
+      ],
+      "children": [
+        19
+      ]
+    },
+    {
+      "name": "pTorus5_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        -2.4424906541753444e-15,
+        -8.55904483795166,
+        -0.00014452176401391625
+      ],
+      "children": [
+        20
+      ]
+    },
+    {
+      "name": "pTorus5",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 2
+    },
+    {
+      "name": "pTorus21_$AssimpFbx$_RotationPivot",
+      "translation": [
+        0,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        22
+      ]
+    },
+    {
+      "name": "pTorus21_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        23
+      ]
+    },
+    {
+      "name": "pTorus21_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        0,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        24
+      ]
+    },
+    {
+      "name": "pTorus21_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        25
+      ]
+    },
+    {
+      "name": "pTorus21",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 3
+    },
+    {
+      "name": "pTorus6_$AssimpFbx$_RotationPivot",
+      "translation": [
+        0.09390763193368912,
+        8.539643287658691,
+        0.9169484376907349
+      ],
+      "children": [
+        27
+      ]
+    },
+    {
+      "name": "pTorus6_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        -0.09390763193368912,
+        -8.539643287658691,
+        -0.9169484376907349
+      ],
+      "children": [
+        28
+      ]
+    },
+    {
+      "name": "pTorus6_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        0.09390763193368912,
+        8.539643287658691,
+        0.9169484376907349
+      ],
+      "children": [
+        29
+      ]
+    },
+    {
+      "name": "pTorus6_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        -0.09390763193368912,
+        -8.539643287658691,
+        -0.9169484376907349
+      ],
+      "children": [
+        30
+      ]
+    },
+    {
+      "name": "pTorus6",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 4
+    },
+    {
+      "name": "pTorus7_$AssimpFbx$_RotationPivot",
+      "translation": [
+        -0.8926199674606323,
+        8.557807922363281,
+        0.07316893339157104
+      ],
+      "children": [
+        32
+      ]
+    },
+    {
+      "name": "pTorus7_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0.8926199674606323,
+        -8.557807922363281,
+        -0.07316893339157104
+      ],
+      "children": [
+        33
+      ]
+    },
+    {
+      "name": "pTorus7_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        -0.8926199674606323,
+        8.557807922363281,
+        0.07316893339157104
+      ],
+      "children": [
+        34
+      ]
+    },
+    {
+      "name": "pTorus7_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0.8926199674606323,
+        -8.557807922363281,
+        -0.07316893339157104
+      ],
+      "children": [
+        35
+      ]
+    },
+    {
+      "name": "pTorus7",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 5
+    },
+    {
+      "name": "pTorus24_$AssimpFbx$_RotationPivot",
+      "translation": [
+        0,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        37
+      ]
+    },
+    {
+      "name": "pTorus24_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        38
+      ]
+    },
+    {
+      "name": "pTorus24_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        0,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        39
+      ]
+    },
+    {
+      "name": "pTorus24_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        40
+      ]
+    },
+    {
+      "name": "pTorus24",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 6
+    },
+    {
+      "name": "pTorus23_$AssimpFbx$_RotationPivot",
+      "translation": [
+        2.168404344971009e-19,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        42
+      ]
+    },
+    {
+      "name": "pTorus23_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        -2.168404344971009e-19,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        43
+      ]
+    },
+    {
+      "name": "pTorus23_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        2.168404344971009e-19,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        44
+      ]
+    },
+    {
+      "name": "pTorus23_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        -2.168404344971009e-19,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        45
+      ]
+    },
+    {
+      "name": "pTorus23",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 7
+    },
+    {
+      "name": "pTorus22_$AssimpFbx$_RotationPivot",
+      "translation": [
+        -1.0625181290357943e-17,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        47
+      ]
+    },
+    {
+      "name": "pTorus22_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        1.0625181290357943e-17,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        48
+      ]
+    },
+    {
+      "name": "pTorus22_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        -1.0625181290357943e-17,
+        10.854080200195312,
+        0.0008406611741520464
+      ],
+      "children": [
+        49
+      ]
+    },
+    {
+      "name": "pTorus22_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        1.0625181290357943e-17,
+        -10.854080200195312,
+        -0.0008406611741520464
+      ],
+      "children": [
+        50
+      ]
+    },
+    {
+      "name": "pTorus22",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 8
+    },
+    {
+      "name": "Boxing_Bag_$AssimpFbx$_RotationPivot",
+      "translation": [
+        0,
+        3.7579591274261475,
+        0
+      ],
+      "children": [
+        52
+      ]
+    },
+    {
+      "name": "Boxing_Bag_$AssimpFbx$_Rotation",
+      "rotation": [
+        0,
+        -0.27232301899799216,
+        0,
+        0.9622058892585407
+      ],
+      "children": [
+        53
+      ]
+    },
+    {
+      "name": "Boxing_Bag_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0,
+        -3.7579591274261475,
+        0
+      ],
+      "children": [
+        54
+      ]
+    },
+    {
+      "name": "Boxing_Bag_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        0,
+        3.7579591274261475,
+        0
+      ],
+      "children": [
+        55
+      ]
+    },
+    {
+      "name": "Boxing_Bag_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0,
+        -3.7579591274261475,
+        0
+      ],
+      "children": [
+        56
+      ]
+    },
+    {
+      "name": "Boxing_Bag",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 9
+    },
+    {
+      "name": "pTorus2_$AssimpFbx$_RotationPivot",
+      "translation": [
+        0,
+        11,
+        0
+      ],
+      "children": [
+        58
+      ]
+    },
+    {
+      "name": "pTorus2_$AssimpFbx$_RotationPivotInverse",
+      "translation": [
+        0,
+        -11,
+        0
+      ],
+      "children": [
+        59
+      ]
+    },
+    {
+      "name": "pTorus2_$AssimpFbx$_ScalingPivot",
+      "translation": [
+        0,
+        11,
+        0
+      ],
+      "children": [
+        60
+      ]
+    },
+    {
+      "name": "pTorus2_$AssimpFbx$_ScalingPivotInverse",
+      "translation": [
+        0,
+        -11,
+        0
+      ],
+      "children": [
+        61
+      ]
+    },
+    {
+      "name": "pTorus2",
+      "extras": {
+        "UserProperties": "",
+        "IsNull": false,
+        "DefaultAttributeIndex": 0,
+        "InheritType": 1,
+        "RotationActive": true,
+        "ScalingMax": null,
+        "currentUVSet": "map1"
+      },
+      "mesh": 10
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_materials_volume"
+  ]
+}

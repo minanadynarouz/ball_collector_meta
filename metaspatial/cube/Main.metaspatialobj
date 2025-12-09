@@ -1,0 +1,133 @@
+scene: docref:Main.scene
+entities:
+  com.meta.models.AssetFolder:
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Material
+            - ref:cube
+        com.meta.components.Name:
+          name: cube
+  com.meta.models.AssetRoot:
+    - components:
+        com.meta.components.AssetMetadata:
+          {}
+        com.meta.components.AssetRoot:
+          defaultScene: ref:Scene
+          scenes:
+            - ref:Scene
+  com.meta.models.Geometry:
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry.bin
+          mode: Triangles
+      tag: Geometry
+  com.meta.models.Image:
+    - components:
+        com.meta.components.Asset:
+          path: assets/Brick_ORM.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Brick_ORM
+      tag: Brick_ORM
+    - components:
+        com.meta.components.Asset:
+          path: assets/Brick_Color.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Brick_Color
+      tag: Brick_Color
+    - components:
+        com.meta.components.Asset:
+          path: assets/Brick_Normal.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Brick_Normal
+      tag: Brick_Normal
+  com.meta.models.Material:
+    - uri: docref:materials/Material.metaspatialmaterial
+      tag: Material
+    - uri: docref:materials/Brick.metaspatialmaterial
+    - uri: docref:materials/Material1.metaspatialmaterial
+      tag: Material1
+  com.meta.models.Mesh:
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive
+        com.meta.components.Name:
+          name: cube
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: cube
+  com.meta.models.Primitive:
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry
+          material: ref:Material1
+      tag: Primitive
+  com.meta.models.Sampler:
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler0
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler1
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: Linear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: Sampler2
+  com.meta.models.Texture:
+    - uri: docref:textures/texture2.metaspatialtexture
+      tag: texture2
+    - uri: docref:textures/texture3.metaspatialtexture
+      tag: texture3
+    - uri: docref:textures/texture1.metaspatialtexture
+      tag: texture1
+    - uri: docref:textures/New Texture.metaspatialtexture
+      tag: New Texture
+    - uri: docref:textures/New Texture1.metaspatialtexture
+      tag: New Texture1
+    - uri: docref:textures/New Texture2.metaspatialtexture
+      tag: New Texture2
+metadata:
+  version: 1.35

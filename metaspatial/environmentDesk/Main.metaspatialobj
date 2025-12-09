@@ -1,0 +1,505 @@
+scene: docref:Main.scene
+entities:
+  com.meta.models.AssetFolder:
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:ceilingBake_beauty
+            - ref:deskScreenBake_beauty
+            - ref:floorDeskScreenBake_beauty
+            - ref:ceilingBake_mat
+            - ref:deskScreenBake_mat
+            - ref:floorBake_mat
+        com.meta.components.Name:
+          name: environment_desk
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_0
+            - ref:Material_0.003
+        com.meta.components.Name:
+          name: A red boxing glove
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_01
+            - ref:Material_0.001
+        com.meta.components.Name:
+          name: Team-Colored Starting Platform
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_02
+            - ref:Material_0.0011
+        com.meta.components.Name:
+          name: A wooden plank
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_03
+            - ref:Material_0.050
+        com.meta.components.Name:
+          name: Trapdoor
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_04
+            - ref:Material_0.0012
+        com.meta.components.Name:
+          name: Team-Colored Starting Platform
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_05
+            - ref:Material_0.0013
+        com.meta.components.Name:
+          name: a photographer pit
+    - components:
+        com.meta.components.AssetFolder:
+          assets:
+            - ref:Image_06
+            - ref:Image_1
+            - ref:Image_2
+            - ref:Material_0.0031
+            - ref:Mesh1.002
+        com.meta.components.Name:
+          name: rustic wood planks
+  com.meta.models.AssetRoot:
+    - components:
+        com.meta.components.AssetMetadata:
+          {}
+        com.meta.components.AssetRoot:
+          defaultScene: ref:Scene
+          scenes:
+            - ref:Scene
+  com.meta.models.Geometry:
+    - components:
+        com.meta.components.Geometry:
+          data: binary/Geometry.bin
+          mode: Triangles
+      tag: Geometry
+  com.meta.models.Image:
+    - components:
+        com.meta.components.Asset:
+          path: assets/deskScreenBake_beauty.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: deskScreenBake_beauty
+      tag: deskScreenBake_beauty
+    - components:
+        com.meta.components.Asset:
+          path: assets/floorDeskScreenBake_beauty.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: floorDeskScreenBake_beauty
+      tag: floorDeskScreenBake_beauty
+    - components:
+        com.meta.components.Asset:
+          path: assets/ceilingBake_beauty.jpg
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/jpeg
+          width: 1024
+        com.meta.components.Name:
+          name: ceilingBake_beauty
+      tag: ceilingBake_beauty
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_0.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_0
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_01.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_01
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_02.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_02
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_03.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_03
+    - components:
+        com.meta.components.Asset:
+          path: assets/Soil_Normal.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Soil_Normal
+      tag: Soil_Normal
+    - components:
+        com.meta.components.Asset:
+          path: assets/Soil_ORM.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Soil_ORM
+      tag: Soil_ORM
+    - components:
+        com.meta.components.Asset:
+          path: assets/Soil_Color.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Soil_Color
+      tag: Soil_Color
+    - components:
+        com.meta.components.Asset:
+          path: assets/Soil_Color1.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Soil_Color
+      tag: Soil_Color1
+    - components:
+        com.meta.components.Asset:
+          path: assets/Soil_Normal1.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Soil_Normal
+      tag: Soil_Normal1
+    - components:
+        com.meta.components.Asset:
+          path: assets/Soil_ORM1.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Soil_ORM
+      tag: Soil_ORM1
+    - components:
+        com.meta.components.Asset:
+          path: assets/Stone_Color.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Stone_Color
+      tag: Stone_Color
+    - components:
+        com.meta.components.Asset:
+          path: assets/Stone_ORM.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Stone_ORM
+      tag: Stone_ORM
+    - components:
+        com.meta.components.Asset:
+          path: assets/Stone_Normal.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Stone_Normal
+      tag: Stone_Normal
+    - components:
+        com.meta.components.Asset:
+          path: assets/Plastic Diamond_ORM.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Plastic Diamond_ORM
+      tag: Plastic Diamond_ORM
+    - components:
+        com.meta.components.Asset:
+          path: assets/Plastic Diamond_Normal.png
+        com.meta.components.Image:
+          height: 1024
+          mimeType: image/png
+          width: 1024
+        com.meta.components.Name:
+          name: Plastic Diamond_Normal
+      tag: Plastic Diamond_Normal
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_04.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_04
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_05.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_05
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_2.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_2
+      tag: Image_2
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_06.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_0
+      tag: Image_06
+    - components:
+        com.meta.components.Asset:
+          path: assets/Image_1.jpg
+        com.meta.components.Image:
+          height: 2048
+          mimeType: image/jpeg
+          width: 2048
+        com.meta.components.Name:
+          name: Image_1
+      tag: Image_1
+  com.meta.models.Material:
+    - uri: docref:materials/deskScreenBake_mat.metaspatialmaterial
+      tag: deskScreenBake_mat
+    - uri: docref:materials/floorBake_mat.metaspatialmaterial
+      tag: floorBake_mat
+    - uri: docref:materials/ceilingBake_mat.metaspatialmaterial
+      tag: ceilingBake_mat
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.003
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.001
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.0011
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.050
+    - uri: docref:materials/Soil.metaspatialmaterial
+    - uri: docref:materials/Soil1.metaspatialmaterial
+    - uri: docref:materials/Stone.metaspatialmaterial
+    - uri: docref:materials/Plastic Diamond.metaspatialmaterial
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.0012
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.0013
+    - uri: docref:materials/Material_0.metaspatialmaterial
+      tag: Material_0.0031
+  com.meta.models.Mesh:
+    - components:
+        com.meta.components.Mesh:
+          morphTargetNames:
+            []
+          morphTargetWeights:
+            []
+          primitives:
+            - ref:Primitive
+        com.meta.components.Name:
+          name: Mesh1.002
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+      tag: Mesh1.002
+  com.meta.models.Primitive:
+    - components:
+        com.meta.components.Primitive:
+          geometry: ref:Geometry
+          material: ref:Material_0.0031
+      tag: Primitive
+  com.meta.models.Sampler:
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler0
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler01
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler02
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler03
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler04
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler05
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler06
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler07
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler08
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler09
+    - components:
+        com.meta.components.Name:
+          name: sampler0
+        com.meta.components.Sampler:
+          magFilter: Linear
+          minFilter: LinearMipmapLinear
+          wrapS: Repeat
+          wrapT: Repeat
+      tag: sampler010
+  com.meta.models.Texture:
+    - uri: docref:textures/texture1.metaspatialtexture
+      tag: texture1
+    - uri: docref:textures/texture3.metaspatialtexture
+      tag: texture3
+    - uri: docref:textures/texture2.metaspatialtexture
+      tag: texture2
+    - uri: docref:textures/texture11.metaspatialtexture
+      tag: texture11
+    - uri: docref:textures/texture12.metaspatialtexture
+      tag: texture12
+    - uri: docref:textures/texture13.metaspatialtexture
+      tag: texture13
+    - uri: docref:textures/texture14.metaspatialtexture
+      tag: texture14
+    - uri: docref:textures/texture21.metaspatialtexture
+      tag: texture21
+    - uri: docref:textures/texture31.metaspatialtexture
+      tag: texture31
+    - uri: docref:textures/texture15.metaspatialtexture
+      tag: texture15
+    - uri: docref:textures/texture22.metaspatialtexture
+      tag: texture22
+    - uri: docref:textures/texture32.metaspatialtexture
+      tag: texture32
+    - uri: docref:textures/texture16.metaspatialtexture
+      tag: texture16
+    - uri: docref:textures/texture17.metaspatialtexture
+      tag: texture17
+    - uri: docref:textures/texture23.metaspatialtexture
+      tag: texture23
+    - uri: docref:textures/texture33.metaspatialtexture
+      tag: texture33
+    - uri: docref:textures/texture18.metaspatialtexture
+      tag: texture18
+    - uri: docref:textures/texture24.metaspatialtexture
+      tag: texture24
+    - uri: docref:textures/texture19.metaspatialtexture
+      tag: texture19
+    - uri: docref:textures/texture110.metaspatialtexture
+      tag: texture110
+    - uri: docref:textures/texture111.metaspatialtexture
+      tag: texture111
+    - uri: docref:textures/texture25.metaspatialtexture
+      tag: texture25
+    - uri: docref:textures/texture34.metaspatialtexture
+      tag: texture34
+metadata:
+  version: 1.35

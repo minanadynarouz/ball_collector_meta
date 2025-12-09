@@ -1,0 +1,1288 @@
+entities:
+  com.meta.models.Scene:
+    - components:
+        com.meta.components.Name:
+          {}
+        com.meta.components.Scene:
+          nodes:
+            - ref:A sturdy window perch
+            - ref:Sturdy wooden ladder
+            - ref:Simple wooden picture frame
+            - ref:Panel1
+            - ref:planeForSlider
+            - ref:water slide
+            - ref:A charming cat calendar
+            - ref:chair
+            - ref:A wooden figurine shelf
+            - ref:brokentv
+            - ref:Moon
+            - ref:Planet
+            - ref:A leather punching bag
+            - ref:A bed
+            - ref:Swinging pendulum
+            - ref:A hand-held propeller model
+            - ref:LeatherSofa
+            - ref:TV
+            - ref:SmartSpeaker
+            - ref:Sideboard
+            - ref:BookStackHorizontal
+            - ref:PictureFrameStand
+            - ref:Plant_B
+            - ref:PotStand
+            - ref:robot
+            - ref:woven rope
+            - ref:a hook
+            - ref:A witchball ornament
+            - ref:twistedtorus
+            - ref:floor
+            - ref:A red boxing glove
+            - ref:welcomePanel
+            - ref:right_glove
+            - ref:twistedtorus duplicate
+            - ref:twistedtorus duplicate1
+            - ref:floor duplicate
+            - ref:twistedtorus duplicate duplicate1
+            - ref:wall duplicate
+            - ref:sphere duplicate2
+            - ref:TV duplicate
+            - ref:water slide duplicate
+            - ref:planeForSlider duplicate
+            - ref:Sturdy wooden ladder duplicate
+            - ref:Sturdy wooden ladder duplicate duplicate
+      tag: Scene
+  com.meta.models.SceneNode:
+    - components:
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.PanelUI:
+          config: /ui/welcome.uikitml
+        com.iwsdk.components.ScreenSpace:
+          left: 20px
+          top: 20px
+          height: 40%
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: welcomePanel
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.710261166
+            - 0
+            - -0.703938246
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 2.94421196
+            - 1.46510816
+            - 1
+          translation:
+            - 9.48863411
+            - 2.61260343
+            - 4.21435308
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: welcomePanel
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A red boxing glove/Main.metaspatialobj
+        com.meta.components.Name:
+          name: right_glove
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 3.14159274
+            - 3.14159274
+            - 0
+            - 0
+          rotation.format: Euler
+          scale:
+            - -0.230456993
+            - 0.213062331
+            - 0.175732061
+          translation:
+            - 6.89926815
+            - 2.56846642
+            - -9.31360531
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: right_glove
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A red boxing glove/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A red boxing glove
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0
+            - 3.14159274
+            - 0
+            - 0
+          rotation.format: Euler
+          scale:
+            - 0.217954859
+            - 0.193670064
+            - 0.259338468
+          translation:
+            - 7.22313547
+            - 2.58804321
+            - -9.31360531
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A red boxing glove
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          type: 1
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:plane/Main.metaspatialobj
+        com.meta.components.Name:
+          name: floor
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.00165991322
+            - 0.999998629
+            - 0
+            - 5.96045737e-08
+          rotation.format: Quaternion
+          scale:
+            - 50
+            - 1
+            - 50
+          translation:
+            - -0.526657701
+            - 5.1403265
+            - -0.000231670041
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: floor
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:twistedtorus/Main.metaspatialobj
+        com.meta.components.Name:
+          name: twistedtorus
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 10
+            - 5
+            - 10
+          translation:
+            - -1.26249707
+            - 5.1321311
+            - -0.00023175776
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: twistedtorus
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:twistedtorus/Main.metaspatialobj
+        com.meta.components.Name:
+          name: twistedtorus duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 7
+            - 5
+            - 7
+          translation:
+            - -6.28428555
+            - 5.1321311
+            - -4.21677876
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: twistedtorus duplicate
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:twistedtorus/Main.metaspatialobj
+        com.meta.components.Name:
+          name: twistedtorus duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 5
+            - 5
+            - 5
+          translation:
+            - -1.26249707
+            - 5.11568975
+            - 5.76438236
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: twistedtorus duplicate1
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:plane/Main.metaspatialobj
+        com.meta.components.Name:
+          name: floor duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - -3.14137292
+            - 0
+            - -3.12733412
+            - 0
+          rotation.format: Euler
+          scale:
+            - 50
+            - 1
+            - 50
+          translation:
+            - -0.270392776
+            - 0.17087698
+            - 0.0119289421
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: floor duplicate
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:twistedtorus/Main.metaspatialobj
+        com.meta.components.Name:
+          name: twistedtorus duplicate duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 5
+            - 5
+            - 5
+          translation:
+            - 3.20243597
+            - 5.1321311
+            - -7.56701756
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: twistedtorus duplicate duplicate1
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A witchball ornament/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A witchball ornament
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -1.26249707
+            - 3.25481749
+            - 0.000327333808
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A witchball ornament
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:a hook/Main.metaspatialobj
+        com.meta.components.Name:
+          name: a hook
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 0.230867863
+            - 0.170972332
+            - 0.366607696
+          translation:
+            - -6.33934116
+            - 3.00968766
+            - -4.35827732
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: a hook
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:woven rope/Main.metaspatialobj
+        com.meta.components.Name:
+          name: woven rope
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - -0.689658701
+            - 0
+            - 0
+            - 0.724134564
+          rotation.format: Quaternion
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -6.4591465
+            - 4.18982649
+            - -4.31407738
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: woven rope
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.iwsdk.components.Robot:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:robot/Main.metaspatialobj
+        com.meta.components.Name:
+          name: robot
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.911315799
+            - 0
+            - 0.411708057
+            - 2.84945312e-08
+          rotation.format: Quaternion
+          scale:
+            - 2.72723866
+            - 2.01678038
+            - 1.71705532
+          translation:
+            - -8.46143055
+            - 1.0450604
+            - -8.67936134
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: robot
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:plane3/Main.metaspatialobj
+        com.meta.components.Name:
+          name: wall duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.706904769
+            - 0.0169056319
+            - 0.706904531
+            - 0.0169056393
+          rotation.format: Quaternion
+          scale:
+            - 1.37989736
+            - 2.16909313
+            - 1
+          translation:
+            - 9.42461777
+            - 2.2319622
+            - -1.32176888
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: wall duplicate
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:PotStand/Main.metaspatialobj
+        com.meta.components.Name:
+          name: PotStand
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1.29560113
+            - 1.46433353
+            - 1.40314376
+          translation:
+            - 8.76881695
+            - 0.324685991
+            - -2.80468297
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: PotStand
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Plant_B/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Plant_B
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1.30552816
+            - 1.30764508
+            - 1.77932286
+          translation:
+            - 8.75561619
+            - 1.15874529
+            - -2.77653885
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Plant_B
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:PictureFrameStand/Main.metaspatialobj
+        com.meta.components.Name:
+          name: PictureFrameStand
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - -0.699783027
+            - -0.0139475698
+            - 0.71419704
+            - -0.00562899234
+          rotation.format: Quaternion
+          scale:
+            - 8.79934025
+            - 9.0138073
+            - 1
+          translation:
+            - 9.9088316
+            - 2.48598266
+            - 0.0117644602
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: PictureFrameStand
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:BookStackHorizontal/Main.metaspatialobj
+        com.meta.components.Name:
+          name: BookStackHorizontal
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.77839005
+            - 0
+            - 0.627780974
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 1.54309893
+            - 2.82044864
+            - 1.94850576
+          translation:
+            - 9.22990894
+            - 1.86265469
+            - 2.30794358
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: BookStackHorizontal
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Sideboard/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Sideboard
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.000332443044
+            - 2.66453568e-15
+            - 0.99999994
+            - 5.96046519e-08
+          rotation.format: Quaternion
+          scale:
+            - 1.98083603
+            - 1.78561354
+            - 2.41894007
+          translation:
+            - 9.2116909
+            - 0.339618176
+            - 3.79217196
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Sideboard
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:SmartSpeaker/Main.metaspatialobj
+        com.meta.components.Name:
+          name: SmartSpeaker
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.881868124
+            - 0
+            - -0.471496195
+            - -2.64832796e-08
+          rotation.format: Quaternion
+          scale:
+            - 2.23252106
+            - 7.65367413
+            - 6.436409
+          translation:
+            - 8.85966301
+            - 0.324686408
+            - 9.32377148
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: SmartSpeaker
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:TV/Main.metaspatialobj
+        com.meta.components.Name:
+          name: TV
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.710355043
+            - 0
+            - -0.703843594
+            - -6.28483861e-08
+          rotation.format: Quaternion
+          scale:
+            - 2.61798429
+            - 2.33279562
+            - 1.31821859
+          translation:
+            - 9.58133125
+            - 1.64170945
+            - 4.21918488
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: TV
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:LeatherSofa/Main.metaspatialobj
+        com.meta.components.Name:
+          name: LeatherSofa
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.00380197982
+            - 1.60514709e-11
+            - 0.999992788
+            - 5.86403601e-08
+          rotation.format: Quaternion
+          scale:
+            - 1.71199107
+            - 1.24793327
+            - 1.44298804
+          translation:
+            - -5.87539959
+            - 0.230781794
+            - 8.93806553
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: LeatherSofa
+    - components:
+        com.iwsdk.components.Spinner:
+          speed: 4
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A hand-held propeller model/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A hand-held propeller model
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -1.30937052
+            - 3.65426874
+            - 5.77278042
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A hand-held propeller model
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Swinging pendulum/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Swinging pendulum
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 0.617032707
+            - 1
+          translation:
+            - -1.31211579
+            - 3.92991495
+            - 5.77109814
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Swinging pendulum
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A bed/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A bed
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.00194340944
+            - -6.36354372e-11
+            - 0.999998093
+            - 5.95602003e-08
+          rotation.format: Quaternion
+          scale:
+            - 2.1963203
+            - 2.18013644
+            - 2.16466045
+          translation:
+            - 1.1394397
+            - 0.324685991
+            - 7.5932045
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A bed
+    - components:
+        com.iwsdk.components.Spinner:
+          speed: 3
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:sphere/Main.metaspatialobj
+        com.meta.components.Name:
+          name: sphere duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -1.58867788
+            - 4.33447504
+            - -0.999351203
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: sphere duplicate2
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A leather punching bag/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A leather punching bag
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -6.3303833
+            - 1.08709645
+            - -4.35466862
+          componentVersion: 1
+        com.meta.components.Visibility:
+          {}
+      tag: A leather punching bag
+    - components:
+        com.iwsdk.components.Spinner:
+          speed: 2
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Planet/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Planet
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 0.238244355
+            - 0.241087109
+            - 0.294557035
+          translation:
+            - 0
+            - 4.18696499
+            - -0.135078669
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Planet
+    - components:
+        com.iwsdk.components.Spinner:
+          speed: 4
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Moon/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Moon
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 0.108991109
+            - 0.102211364
+            - 0.0854026973
+          translation:
+            - -1.53279972
+            - 4.38447762
+            - 0.94095993
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Moon
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:tv screen/Main.metaspatialobj
+        com.meta.components.Name:
+          name: brokentv
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 2.2711699
+            - 2.04926872
+            - 1
+          translation:
+            - 1.67638063e-08
+            - 0.158109307
+            - -9.11863041
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: brokentv
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:TV/Main.metaspatialobj
+        com.meta.components.Name:
+          name: TV duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.999999106
+            - 2.63101718e-08
+            - 0.00133933406
+            - 2.39669706e-08
+          rotation.format: Quaternion
+          scale:
+            - 3.96394348
+            - 3.72759056
+            - 1.31821859
+          translation:
+            - -0.0393891186
+            - -0.0260019302
+            - -9.02130699
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: TV duplicate
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A wooden figurine shelf/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A wooden figurine shelf
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 1
+            - 1
+            - 1
+          translation:
+            - -5.27902794
+            - 0.180000007
+            - -9.10442543
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A wooden figurine shelf
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:chair/Main.metaspatialobj
+        com.meta.components.Name:
+          name: chair
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.729029655
+            - 0
+            - -0.684482157
+            - -4.07983265e-08
+          rotation.format: Quaternion
+          scale:
+            - 0.716567755
+            - 0.825399637
+            - 0.705541909
+          translation:
+            - 7.75208282
+            - 0.324685991
+            - 3.25765061
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: chair
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A charming cat calendar/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A charming cat calendar
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.format: Euler
+          scale:
+            - 0.241188005
+            - 0.278120071
+            - 0.158085957
+          translation:
+            - -5.27902794
+            - 0.347495139
+            - -9.10442543
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A charming cat calendar
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A funnel-shaped water slide/Main.metaspatialobj
+        com.meta.components.Name:
+          name: water slide
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.700156748
+            - 0.122886375
+            - 0.692745566
+            - -0.12158557
+          rotation.format: Quaternion
+          scale:
+            - 3.78432131
+            - 3.63420081
+            - 2.21275091
+          translation:
+            - -16.7320442
+            - 5.76729584
+            - -0.43800658
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: water slide
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:plane5/Main.metaspatialobj
+        com.meta.components.Name:
+          name: planeForSlider
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.934076309
+            - 0
+            - 0
+            - -0.357073516
+          rotation.format: Quaternion
+          scale:
+            - 16.8557968
+            - 0.397160649
+            - 8.55950642
+          translation:
+            - -19.2281208
+            - 7.14365005
+            - -0.820400476
+          componentVersion: 1
+        com.meta.components.Visibility:
+          {}
+      tag: planeForSlider
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A funnel-shaped water slide/Main.metaspatialobj
+        com.meta.components.Name:
+          name: water slide duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.635271668
+            - 0.0903659314
+            - 0.755925536
+            - -0.129770756
+          rotation.format: Quaternion
+          scale:
+            - 3.78432131
+            - 3.63420081
+            - 2.21275091
+          translation:
+            - -16.5378361
+            - 5.70161343
+            - 6.32109404
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: water slide duplicate
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:plane5/Main.metaspatialobj
+        com.meta.components.Name:
+          name: planeForSlider duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.911729217
+            - 0.00445872359
+            - 0.249182984
+            - -0.326554358
+          rotation.format: Quaternion
+          scale:
+            - 16.8557968
+            - 0.397160649
+            - 8.55950642
+          translation:
+            - -20.2107372
+            - 8.14108181
+            - 7.44775677
+          componentVersion: 1
+        com.meta.components.Visibility:
+          {}
+      tag: planeForSlider duplicate
+    - components:
+        com.iwsdk.components.Interactable:
+          {}
+        com.iwsdk.components.PanelUI:
+          config: /ui/score.uikitml
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.Name:
+          name: Panel1
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.851468027
+            - 0
+            - 0.524406493
+            - 0
+          rotation.format: Quaternion
+          scale:
+            - 3.19646668
+            - 2.1682663
+            - 1
+          translation:
+            - -11.5736675
+            - 4.73835325
+            - -4.08528185
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Panel1
+    - components:
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Simple wooden picture frame/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Simple wooden picture frame
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0
+            - 1.57079637
+            - 0
+            - 0
+          rotation.format: Euler
+          scale:
+            - 10.817009
+            - 3.2950325
+            - 0.999992132
+          translation:
+            - -10.1510735
+            - 2.3202703
+            - 0.0938509554
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Simple wooden picture frame
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Sturdy wooden ladder/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Sturdy wooden ladder
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - -0.60157603
+            - -0.35378319
+            - 0.615265787
+            - -0.366594821
+          rotation.format: Quaternion
+          scale:
+            - 1.85549474
+            - 3.47949886
+            - 1
+          translation:
+            - -7.76754618
+            - -0.153029248
+            - -4.3360076
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Sturdy wooden ladder
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Sturdy wooden ladder/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Sturdy wooden ladder duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.637390018
+            - 0.308855683
+            - 0.64093262
+            - -0.295884341
+          rotation.format: Quaternion
+          scale:
+            - 1.97163284
+            - 2.30881619
+            - 1
+          translation:
+            - -14.0266972
+            - 2.58963585
+            - -7.35249949
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Sturdy wooden ladder duplicate
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:Sturdy wooden ladder/Main.metaspatialobj
+        com.meta.components.Name:
+          name: Sturdy wooden ladder duplicate duplicate
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 0.0116985617
+            - -0.00936322194
+            - 0.754741013
+            - -0.655851722
+          rotation.format: Quaternion
+          scale:
+            - 1.9900744
+            - 2.44262075
+            - 1.00000024
+          translation:
+            - -15.0008068
+            - 2.4050684
+            - -3.74022532
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: Sturdy wooden ladder duplicate duplicate
+    - components:
+        com.iwsdk.components.LocomotionEnvironment:
+          {}
+        com.meta.components.Animatable:
+          {}
+        com.meta.components.DocumentReference:
+          transformType: None
+          documentReference: projref:A sturdy window perch/Main.metaspatialobj
+        com.meta.components.Name:
+          name: A sturdy window perch
+        com.meta.components.PointerNodeInverseComponent:
+          {}
+        com.meta.components.SceneNode:
+          rotation.data:
+            - 1.86212171e-10
+            - 1.57079637
+            - 4.71517803e-09
+            - 0
+          rotation.format: Euler
+          scale:
+            - 1.94756186
+            - 2.4341495
+            - 1
+          translation:
+            - -9.89358234
+            - -1.00613722e-08
+            - 3.33747578
+          componentVersion: 1
+        com.meta.components.Visibility:
+          visible: true
+      tag: A sturdy window perch
+metadata:
+  version: 1.35
